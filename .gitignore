@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# JetBrains IDEs (IntelliJ, GoLand, etc.)
+.idea/
+
+# VS Code
+.vscode/
